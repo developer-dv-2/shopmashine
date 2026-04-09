@@ -1,0 +1,97 @@
+Design brief — Middle section (creative red-themed, not just plain red)
+
+Make the website middle/main content section visually dominant with a creative, unusual red design language. Don’t use a single flat red color — use layered, modern, and tasteful red treatments, animations and micro-interactions that feel professional and slightly unexpected.
+
+Requirements and guidance:
+
+Visual direction (high level)
+
+Primary mood: bold, modern, slightly futuristic — confident use of red as the primary brand accent.
+
+Avoid aggressive or garish red blocks. Instead use layered effects (gradients, glass, overlays, textures) and subtle motion.
+
+Keep accessibility in mind: ensure text over red has sufficient contrast (use white or near-white text; add subtle dark overlay when placing text on saturated red).
+
+Color system
+
+Provide a red palette (example): deep crimson (#8B0000), rich red (#D32F2F), tomato red (#FF4D4F), pinkish-red accent (#FF6B6B), and dark maroon for depth (#5A0F0F). Also include near-black and off-white neutrals.
+
+Use translucent white or near-black overlays to improve legibility on top of vivid reds.
+
+Background treatments (use multiple, layered approaches)
+
+Gradient layers: subtle multi-stop gradients (e.g., deep crimson → rich red → soft pinkish-red) with angled or radial gradients.
+
+Textured overlays: low-opacity grain/noise or subtle diagonal stripes to add depth (very low contrast so it isn’t distracting).
+
+SVG organic shapes: floating, blurred SVG shapes in different red hues behind content (blur + mix-blend-mode: screen) to create an artful backdrop.
+
+Glassmorphism panels: frosted glass cards (backdrop-filter: blur + translucent white/black with red tint) placed on top of richer red backgrounds.
+
+Motion & micro-interactions
+
+Subtle parallax: background red shapes move slightly on scroll or pointer move (small, smooth transforms).
+
+Hover reveal: interactive cards with red glow/shadow on hover; icon color flips between white/red.
+
+Accent pulses: use soft “heartbeat” pulses on CTAs or important metrics (slightly faster for top menu phone icon as requested). Keep pulse subtle, not jarring.
+
+Entrance animations: content blocks should fade/slide in with a small scale and slight red-tinted shadow to feel cohesive.
+
+Shadows and depth
+
+Use soft, colored shadows (very low alpha red/dark) to create depth. Example: box-shadow: 0 12px 30px rgba(139,0,0,0.10).
+
+Animate shadow softness subtly when hovered or on pulse.
+
+Components & layout ideas
+
+Hero + stats band: large hero area with red layered background, headline in white, CTAs with animated outline and micro-pulse. Below hero, show KPI cards with glass panels, subtle red glows for active metrics.
+
+Trade cards / live feed: cards with translucent backgrounds that pick up underlying red gradients; small red indicators for “live”, animated green/red micro-bars for profit/loss.
+
+Split-section layouts: left content white (or dark) panel, right side creative red artboard with SVG shapes and animated price sparkline.
+
+CTA treatment: primary CTA uses a vibrant red solid with subtle shadow and hover transform (scale 1.02) plus a secondary outlined CTA with red border and animated gradient border on hover.
+
+Accessibility & usability
+
+Ensure minimum contrast for text over any red background (WCAG guidance). Where contrast is marginal, add a semi-opaque dark overlay behind text or use bold/large typography.
+
+Provide a “reduce motion” setting respecting user prefers-reduced-motion.
+
+Keep interactive areas large and tappable on mobile.
+
+Performance considerations
+
+Use optimized SVGs and small CSS animations (transform, opacity) instead of heavy JS.
+
+Lazy-load background images or heavy SVGs. Use will-change sparingly.
+
+Limit number of moving layers to 2–3 for mobile.
+
+Mobile & responsive behavior
+
+Mobile-first: stack content vertically, reduce parallax amount and animation complexity on small screens.
+
+Preserve the red aesthetic with simplified gradients and single SVG accent on small screens; keep text legible and buttons large.
+
+Deliverables for Replit AI
+
+Implement one representative middle section example: hero + 3 KPI cards + a live-trade preview card.
+
+Use CSS (Tailwind or plain CSS) with examples of gradient, glass panel, SVG accents, and animations described above.
+
+Provide fallback static styles for older browsers and a prefers-reduced-motion version.
+
+Example quick CSS hints (for Replit AI to implement)
+
+gradient background: background: linear-gradient(135deg, #8B0000 0%, #D32F2F 45%, #FF6B6B 100%);
+
+glass card: background: rgba(255,255,255,0.06); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.06);
+
+subtle pulse: @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(255,75,75,0.25);} 70% { box-shadow: 0 0 0 10px rgba(255,75,75,0);} 100% { box-shadow: 0 0 0 0 rgba(255,75,75,0);} }
+
+animated SVG blur: use <svg> with <filter id="g"><feGaussianBlur stdDeviation="30" /></filter> and CSS filter: url(#g); opacity: .35; mix-blend-mode: screen;
+
+Tone instruction: bold, experimental, premium — not childish. The red theme should feel deliberate and professional, not overwhelming. Ask Replit AI to provide the implementation as a visual demo (HTML + CSS + minimal JS) for the middle section, mobile responsive, with a “reduce motion” toggle.

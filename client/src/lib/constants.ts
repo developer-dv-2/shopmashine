@@ -1,0 +1,2 @@
+export const PHONE_NUMBER = '+998997074440';
+export const PHONE_NUMBER_DISPLAY = '+998 99 707 44 40';
